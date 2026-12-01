@@ -1,10 +1,10 @@
 {
     "bomFormat": "CycloneDX",
     "specVersion": "1.5",
-    "serialNumber": "urn:uuid:b116d39e-a08b-4d7b-9da3-3e0db97ad6bc",
+    "serialNumber": "urn:uuid:e5134663-197e-43fb-89bd-920292530dbf",
     "version": 1,
     "metadata": {
-        "timestamp": "2026-08-25T13:26:11Z",
+        "timestamp": "2026-10-29T10:03:02Z",
         "tools": [
             {
                 "vendor": "Black Duck",
@@ -24,9 +24,9 @@
         ],
         "component": {
             "type": "application",
-            "bom-ref": "739cdcd6-b37b-49b2-949a-ba32c1c1e25f",
+            "bom-ref": "952c6b73-b9b5-45c9-bbbe-3250e2ce7677",
             "name": "led_Part_Drivers",
-            "version": "2.2.0",
+            "version": "2.2.1",
             "licenses": [
                 {
                     "license": {
@@ -44,7 +44,7 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "739cdcd6-b37b-49b2-949a-ba32c1c1e25f"
+                    "value": "952c6b73-b9b5-45c9-bbbe-3250e2ce7677"
                 }
             ]
         },
@@ -55,10 +55,9 @@
     "components": [
         {
             "type": "library",
-            "bom-ref": "739cdcd6-b37b-49b2-949a-ba32c1c1e25f---c9201033-f81e-466b-8a78-36cc39d8add9",
-            "author": "STMicroelectronics",
+            "bom-ref": "952c6b73-b9b5-45c9-bbbe-3250e2ce7677---395360f5-9794-4f3a-b06f-4bf929efa48c",
             "name": "led_Part_Drivers",
-            "version": "2.2.0",
+            "version": "2.2.1",
             "licenses": [
                 {
                     "license": {
@@ -76,16 +75,16 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "c9201033-f81e-466b-8a78-36cc39d8add9"
+                    "value": "395360f5-9794-4f3a-b06f-4bf929efa48c"
                 }
             ]
         }
     ],
     "dependencies": [
         {
-            "ref": "739cdcd6-b37b-49b2-949a-ba32c1c1e25f",
+            "ref": "952c6b73-b9b5-45c9-bbbe-3250e2ce7677",
             "dependsOn": [
-                "739cdcd6-b37b-49b2-949a-ba32c1c1e25f---c9201033-f81e-466b-8a78-36cc39d8add9"
+                "952c6b73-b9b5-45c9-bbbe-3250e2ce7677---395360f5-9794-4f3a-b06f-4bf929efa48c"
             ]
         }
     ]
